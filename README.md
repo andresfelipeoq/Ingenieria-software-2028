@@ -2,6 +2,8 @@
 
 # Ingeniería de Software 2028
 
+https://andresfelipeoq.github.io/Ingenieria-software-2028
+
 **Una proyección interactiva de cómo se construirá el software, a partir de las tendencias de hoy.**
 
 Ingeniería agéntica · Frontend · Backend · Datos · Seguridad · Nube
