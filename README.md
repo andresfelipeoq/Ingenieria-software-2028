@@ -12,9 +12,7 @@ Ingeniería agéntica · Frontend · Backend · Datos · Seguridad · Nube
 
 ---
 
-## Sobre este proyecto
 
-Sitio web estático y dinámico, en una paleta de azules tecnológicos, que reúne los temas centrales de la ingeniería de software y su evolución esperada hasta 2028. Cada tema es un botón que despliega su contenido. El primer botón contiene un artículo del **Ingeniero Andrés Felipe Osorio Quintero** sobre el alcance actual y futuro de la profesión.
 
 > Las secciones de 2028 son proyecciones razonadas a partir de informes y tendencias de 2026 y 2027. Son estimaciones, no certezas.
 
@@ -48,15 +46,7 @@ ingenieria-software-2028/
 └── README.md      Este documento
 ```
 
-## Publicación
 
-1. Sube los cuatro archivos a la raíz de un repositorio público de GitHub.
-2. En **Settings**, luego **Pages**, elige la rama `main` y la carpeta `/ (root)`.
-3. Tu sitio quedará en `https://TU_USUARIO.github.io/NOMBRE_DEL_REPOSITORIO/`.
-
-## Editar el contenido
-
-Todo el texto está en el arreglo `DATA` de `script.js`. Para el artículo, edita los párrafos del campo `art` del primer elemento.
 
 ---
 
